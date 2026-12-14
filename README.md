@@ -39,4 +39,4 @@ returns NULL ([view.h](view.h)). It only removes rows, so rows other mods add to
 `analog` mod's ANALOG) stay. Firmware 01.00.1600 only: the data source's field offsets come from
 that build.
 
-What has been checked on the goggles is in [docs/safety.md](../../docs/safety.md).
+What has been checked on the goggles is in [docs/safety.md](https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md).
